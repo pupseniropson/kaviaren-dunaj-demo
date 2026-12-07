@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaviareň Dunaj | Coffee in Bratislava</title>
+<meta name="description" content="Neighbourhood cafe in Bratislava. Coffee, cakes and brunch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6f0;--ink:#1d1611;--muted:#6f6257;--accent:#a8502a;--line:#e7dccd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.links{display:flex;gap:30px;font-size:15px;font-weight:500}
+.links a{opacity:.85}.links a:hover{opacity:1}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 26px;border-radius:6px;font-weight:600;border:0;cursor:pointer;font-size:15px;transition:background .2s}
+.btn:hover{background:#8e4222}
+.btn.light{background:#fff;color:var(--ink)}.btn.light:hover{background:#f0e8dc}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff}
+.hero>img{position:absolute;inset:0}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,10,.55) 0%,rgba(20,14,10,.15) 40%,rgba(20,14,10,.8) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:72px}
+.hero h1{font-size:clamp(42px,7vw,84px);max-width:760px;margin-bottom:18px}
+.hero p{font-size:19px;max-width:520px;opacity:.9;margin-bottom:30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.strip{border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip div{padding:26px 0;font-size:15px}
+.strip div+div{border-left:1px solid var(--line);padding-left:28px}
+.strip small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+section{padding:96px 0}
+.eyebrow{color:var(--accent);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+h2{font-size:clamp(30px,4vw,46px);margin-bottom:18px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split p{color:var(--muted);margin-bottom:14px;max-width:460px}
+.split .ph{aspect-ratio:4/5;border-radius:8px;overflow:hidden}
+.menu{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:40px}
+.cols h3{font-size:22px;padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:6px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.item span small{display:block;color:var(--muted);font-size:13px}
+.item b{font-weight:500;white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:12px;margin-top:40px}
+.gallery div{border-radius:8px;overflow:hidden}
+.gallery div:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gallery div:nth-child(4){grid-column:span 2}
+.gallery img{transition:transform .5s}.gallery div:hover img{transform:scale(1.04)}
+.visit{background:var(--ink);color:#f3ebe0}
+.visit .split{align-items:start}
+.visit dl{display:grid;grid-template-columns:110px 1fr;row-gap:14px;margin-top:8px}
+.visit dt{color:#a8998a;font-size:14px}
+form{display:grid;gap:12px;background:#2a211a;padding:28px;border-radius:8px}
+form h3{font-size:22px;margin-bottom:6px}
+input,textarea{font:inherit;padding:13px 14px;border-radius:6px;border:1px solid #45382d;background:#1d1611;color:#fff;width:100%}
+textarea{min-height:90px;resize:vertical}
+footer{padding:28px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.links{display:none}.split,.cols{grid-template-columns:1fr;gap:36px}.strip .wrap{grid-template-columns:1fr}.strip div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:170px}section{padding:64px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#">Kaviareň Dunaj</a>
+<div class="links"><a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
+<a class="btn light" href="#visit">Book a table</a>
+</nav></div></header>
+
+<div class="hero">
+<img src="img/latte.jpg" alt="Barista pouring latte art">
+<div class="wrap">
+<h1>Good coffee, made slowly.</h1>
+<p>A neighbourhood cafe in Bratislava Old Town. Coffee, fresh cakes and brunch, every day.</p>
+<div class="cta"><a class="btn" href="#menu">See the menu</a><a class="btn light" href="#visit">Find us</a></div>
+</div>
+</div>
+
+<div class="strip"><div class="wrap">
+<div><small>Open</small>Mon to Sun, 7:30 to 20:00</div>
+<div><small>Address</small>Panská 12, Bratislava</div>
+<div><small>Phone</small><a href="tel:+421900000000">+421 900 000 000</a></div>
+</div></div>
+
+<section id="about"><div class="wrap split">
+<div>
+<div class="eyebrow">About</div>
+<h2>A small place that takes coffee seriously</h2>
+<p>We keep the menu short and do it well. Beans come from a local roaster, cakes are baked in house each morning, and the brunch menu changes with the season.</p>
+<p>Come with a laptop, a friend or a dog. Stay as long as you like.</p>
+</div>
+<div class="ph"><img src="img/interior.jpg" alt="Cafe interior" loading="lazy"></div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+<div class="eyebrow">Menu</div>
+<h2>What we serve</h2>
+<div class="cols">
+<div><h3>Coffee</h3>
+<div class="item"><span>Espresso</span><b>2.20 €</b></div>
+<div class="item"><span>Cappuccino</span><b>3.20 €</b></div>
+<div class="item"><span>Flat white</span><b>3.40 €</b></div>
+<div class="item"><span>Filter<small>V60 or Chemex</small></span><b>4.00 €</b></div></div>
+<div><h3>Bakery</h3>
+<div class="item"><span>Butter croissant</span><b>2.50 €</b></div>
+<div class="item"><span>Banana bread</span><b>2.90 €</b></div>
+<div class="item"><span>Poppy seed strudel</span><b>3.20 €</b></div>
+<div class="item"><span>Cheesecake</span><b>4.20 €</b></div></div>
+<div><h3>Brunch</h3>
+<div class="item"><span>Granola bowl<small>yoghurt, seasonal fruit</small></span><b>6.50 €</b></div>
+<div class="item"><span>Bryndza sandwich</span><b>6.90 €</b></div>
+<div class="item"><span>Avocado toast<small>sourdough, egg</small></span><b>7.90 €</b></div>
+<div class="item"><span>Eggs Benedict</span><b>8.90 €</b></div></div>
+</div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="eyebrow">Gallery</div>
+<h2>Inside the cafe</h2>
+<div class="gallery">
+<div><img src="img/pour.jpg" alt="Pouring milk into coffee" loading="lazy"></div>
+<div><img src="img/filter.jpg" alt="Chemex filter coffee" loading="lazy"></div>
+<div><img src="img/cup.jpg" alt="Takeaway cup" loading="lazy"></div>
+<div><img src="img/bw.jpg" alt="Espresso machine" loading="lazy"></div>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap split">
+<div>
+<div class="eyebrow">Visit</div>
+<h2>Come by</h2>
+<dl>
+<dt>Address</dt><dd>Panská 12, 811 01 Bratislava</dd>
+<dt>Hours</dt><dd>Mon to Sun, 7:30 to 20:00</dd>
+<dt>Phone</dt><dd><a href="tel:+421900000000">+421 900 000 000</a></dd>
+<dt>Email</dt><dd><a href="mailto:hello@kaviarendunaj.sk">hello@kaviarendunaj.sk</a></dd>
+</dl>
+</div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Request sent'">
+<h3>Book a table</h3>
+<input placeholder="Your name" required>
+<input placeholder="Phone or email" required>
+<textarea placeholder="Date, time, number of guests"></textarea>
+<button class="btn" type="submit">Send request</button>
+</form>
+</div></section>
+
+<div class="wrap"><footer><span>© 2026 Kaviareň Dunaj. Demo project.</span><span>Photos: Unsplash</span></footer></div>
+</body>
+</html>
